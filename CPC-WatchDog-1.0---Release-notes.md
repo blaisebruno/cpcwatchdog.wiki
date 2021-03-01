@@ -6,7 +6,7 @@ Instructions pour installer l’outil CPC Watchdog et extraire les « 1-clic CP
 
 3. Dans le script Google Ads, changez l’URL du Google Sheet (SPREADSHEET_URL) avec la vôtre.
 
-4. Dans le script, régler le seuil d’extraction, par exemple: var CPC_THRESHOLD = 2.50  Vous pourrez changer ce seuil ultérieurement
+4. Dans le script, régler le seuil d’extraction, par exemple: var CPC_THRESHOLD = 2.50  Vous pourrez changer ce seuil ultérieurement. Attention, il faut mettre un point et non une virgule.
 
 5. Exécutez le script (confirmez les règles de sécurité la 1ère fois)
 
